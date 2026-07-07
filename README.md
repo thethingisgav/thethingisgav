@@ -2,7 +2,7 @@
 
 ### Head of Marketing @ Decision Lab | Go-to-Market (GTM) Engineer
 
-I look at the market lifecycle through the lens of systems engineering. With a classic foundation in **BSc Computing (Networks & Communications)** and a career built at the intersection of complex software frameworks and commercial scale, I treat growth loops, web architecture, and market discovery as engineering optimisations. 
+I look at the market lifecycle through the lens of systems engineering. With a classic foundation in **BSc Computing (Networks & Communications)** and a career built at the intersection of complex software frameworks and commercial scale, I engineer optimal growth loops, web architecture, and market discovery. 
 
 At **Decision Lab**, we design the future of Decision Intelligence and Antifragility around simulation and Digital Twins. My mission is to build the highly automated, highly visible technical engines that bring our pioneering solutions to market.
 
